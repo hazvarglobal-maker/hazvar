@@ -1,0 +1,42 @@
+{
+  "name": "hazvar-projects",
+  "version": "1.0.0",
+  "description": "HAZVAR Projects - Multidisciplinary project development platform",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "ts-node --project tsconfig.scripts.json scripts/seed.ts",
+    "hash-password": "ts-node --project tsconfig.scripts.json scripts/hashPassword.ts"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.9",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^26.6.11",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.7.1",
+    "bcryptjs": "^3.0.3",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "framer-motion": "^14.14.0",
+    "iron-session": "^9.1.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.83.0",
+    "next": "^16.4.6",
+    "papaparse": "^5.7.1",
+    "postcss": "^8.5.34",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "recharts": "^3.11.2",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^7.0.2",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
+  }
+}

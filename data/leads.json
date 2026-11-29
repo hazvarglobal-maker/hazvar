@@ -1,0 +1,199 @@
+[
+  {
+    "id": "a8317e01-9970-4f10-8f6d-a8b68f6aca22",
+    "createdAt": "2026-10-24T18:21:39.198Z",
+    "updatedAt": "2026-10-29T18:21:39.198Z",
+    "referenceId": "HVL-LH4U-4DBD",
+    "name": "Arslan Tariq",
+    "organization": "Textile Hub Pvt Ltd",
+    "email": "arslan@textilehubpvtltd.com",
+    "whatsapp": "+923529371124",
+    "countryCity": "Karachi, Pakistan",
+    "projectTitle": "E-Commerce Platform for Textile Business",
+    "domains": [
+      "mobile-dev"
+    ],
+    "projectDescription": "We need a full-stack e-commerce platform with payment integration, inventory management, and a customer portal. Must support both Urdu and English.",
+    "budget": "PKR 100,000 - 250,000",
+    "deadline": "2027-01-28",
+    "priority": "Low",
+    "attachments": [],
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-24T18:21:39.198Z",
+    "status": "New",
+    "adminNotes": [],
+    "statusHistory": [
+      {
+        "status": "New",
+        "timestamp": "2026-10-24T18:21:39.198Z",
+        "changedBy": "system"
+      }
+    ],
+    "assignedWorkers": []
+  },
+  {
+    "id": "f0ba0508-af85-4acc-8a2b-8db71577696e",
+    "createdAt": "2026-10-18T18:21:39.198Z",
+    "updatedAt": "2026-10-23T18:21:39.198Z",
+    "referenceId": "HVL-LH4U-4MSK",
+    "name": "Nadia Khalid",
+    "email": "nadia@gmail.com",
+    "whatsapp": "+923481985187",
+    "countryCity": "Karachi, Pakistan",
+    "projectTitle": "AI-Powered Student Attendance System",
+    "domains": [
+      "web-dev",
+      "electronics"
+    ],
+    "projectDescription": "Build an AI attendance system using facial recognition for a university campus with 5000+ students. Need mobile + web dashboard.",
+    "budget": "PKR 50,000 - 100,000",
+    "deadline": "2027-03-25",
+    "priority": "High",
+    "attachments": [],
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-18T18:21:39.198Z",
+    "status": "Contacted",
+    "adminNotes": [],
+    "statusHistory": [
+      {
+        "status": "New",
+        "timestamp": "2026-10-18T18:21:39.198Z",
+        "changedBy": "system"
+      }
+    ],
+    "assignedWorkers": []
+  },
+  {
+    "id": "8584d7db-3487-4481-8ed5-9d948a1d222e",
+    "createdAt": "2026-11-21T18:21:39.198Z",
+    "updatedAt": "2026-11-26T18:21:39.198Z",
+    "referenceId": "HVL-LH4U-VMPK",
+    "name": "Kamran Sheikh",
+    "organization": "AgriTech Solutions",
+    "email": "kamran@agritechsolutions.com",
+    "whatsapp": "+923482407868",
+    "countryCity": "London, UK",
+    "projectTitle": "IoT-Based Smart Farming Dashboard",
+    "domains": [
+      "software-dev",
+      "electronics",
+      "electrical-eng"
+    ],
+    "projectDescription": "Develop a dashboard that integrates with IoT sensors for monitoring soil moisture, weather, and crop health data in real-time.",
+    "budget": "",
+    "deadline": "2027-03-19",
+    "priority": "High",
+    "attachments": [],
+    "consentGiven": true,
+    "consentTimestamp": "2026-11-21T18:21:39.198Z",
+    "status": "Quoted",
+    "adminNotes": [
+      {
+        "id": "00de5268-c3c9-462c-925b-96c278f94073",
+        "note": "Discussed scope on call.",
+        "timestamp": "2026-11-24T18:21:39.198Z"
+      }
+    ],
+    "statusHistory": [
+      {
+        "status": "New",
+        "timestamp": "2026-11-21T18:21:39.198Z",
+        "changedBy": "system"
+      }
+    ],
+    "assignedWorkers": []
+  },
+  {
+    "id": "0de59250-fe18-4cb6-a76e-f405a38f1454",
+    "createdAt": "2026-10-14T18:21:39.198Z",
+    "updatedAt": "2026-10-19T18:21:39.198Z",
+    "referenceId": "HVL-LH4U-X0ZG",
+    "name": "Saima Javed",
+    "organization": "Nexus Corp",
+    "email": "saima@nexuscorp.com",
+    "whatsapp": "+923736237746",
+    "countryCity": "Lahore, Pakistan",
+    "projectTitle": "Corporate Website Redesign",
+    "domains": [
+      "graphic-design"
+    ],
+    "projectDescription": "Complete redesign of our corporate website with modern UI, blog, team page, and contact form. Must be SEO optimized.",
+    "budget": "PKR 250,000 - 500,000",
+    "priority": "High",
+    "attachments": [],
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-14T18:21:39.198Z",
+    "status": "In Progress",
+    "adminNotes": [],
+    "statusHistory": [
+      {
+        "status": "New",
+        "timestamp": "2026-10-14T18:21:39.198Z",
+        "changedBy": "system"
+      }
+    ],
+    "assignedWorkers": []
+  },
+  {
+    "id": "5ce07a6a-485a-4cdc-af15-f490f542a5cc",
+    "createdAt": "2026-10-17T18:21:39.198Z",
+    "updatedAt": "2026-10-22T18:21:39.198Z",
+    "referenceId": "HVL-LH4U-23F6",
+    "name": "Faisal Awan",
+    "organization": "FoodieExpress",
+    "email": "faisal@foodieexpress.com",
+    "whatsapp": "+923502545583",
+    "countryCity": "Islamabad, Pakistan",
+    "projectTitle": "Mobile App for Food Delivery Startup",
+    "domains": [
+      "architecture"
+    ],
+    "projectDescription": "Cross-platform mobile app with real-time order tracking, payment gateway, restaurant panel, and delivery rider app.",
+    "budget": "PKR 250,000 - 500,000",
+    "deadline": "2027-02-08",
+    "priority": "Medium",
+    "attachments": [],
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-17T18:21:39.198Z",
+    "status": "Delivered",
+    "adminNotes": [],
+    "statusHistory": [
+      {
+        "status": "New",
+        "timestamp": "2026-10-17T18:21:39.198Z",
+        "changedBy": "system"
+      }
+    ],
+    "assignedWorkers": []
+  },
+  {
+    "id": "90c43c03-b941-4e12-8d23-429533488d5f",
+    "createdAt": "2026-11-29T11:05:13.396Z",
+    "updatedAt": "2026-11-29T11:07:41.388Z",
+    "referenceId": "HVL-MX1QG2PG-RRR3",
+    "name": "Muhammad Ali",
+    "organization": "Air University",
+    "email": "241383@students.au.edu.pk",
+    "whatsapp": "03106643436",
+    "countryCity": "Khanewal",
+    "projectTitle": "Furniture RAG",
+    "domains": [
+      "ai-ml"
+    ],
+    "projectDescription": "Furniture RAG Assistant",
+    "budget": "100",
+    "deadline": "2026-12-15",
+    "priority": "Medium",
+    "consentGiven": true,
+    "attachments": [
+      "data/uploads/90c43c03-b941-4e12-8d23-429533488d5f/attachment-0.pdf"
+    ],
+    "consentTimestamp": "2026-11-29T11:05:13.396Z",
+    "status": "New",
+    "adminNotes": [],
+    "statusHistory": [],
+    "assignedWorkers": [
+      "37f065c4-d219-444c-8f67-5f1b54083269"
+    ]
+  }
+]

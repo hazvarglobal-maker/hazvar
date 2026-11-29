@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "7b86d9ce-bfba-4fcb-99fb-1e4e786a2492",
+    "createdAt": "2026-09-20T18:21:39.193Z",
+    "updatedAt": "2026-09-27T18:21:39.195Z",
+    "fullName": "Ahmed Khan",
+    "email": "ahmed.khan0@email.com",
+    "whatsapp": "+923131174400",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "university": "COMSATS",
+    "degree": "BSc Mechanical Engineering",
+    "department": "Computer Science",
+    "currentSemester": "1",
+    "graduationYear": "2025",
+    "primaryDomain": "software-dev",
+    "additionalDomains": [
+      "mechanical-eng"
+    ],
+    "subfields": [
+      "desktop-apps",
+      "backend-apis",
+      "devops-ci-cd"
+    ],
+    "specialization": "Digital Marketing",
+    "technicalSkills": [
+      "JavaScript",
+      "Arduino",
+      "MongoDB",
+      "Java",
+      "Python"
+    ],
+    "softwareTools": [
+      "GitHub",
+      "Canva",
+      "Postman",
+      "Trello",
+      "Notion"
+    ],
+    "experienceLevel": "Experienced",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "On-site",
+    "shortIntro": "Hi, I am Ahmed Khan. I am passionate about software dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-20T18:21:39.195Z",
+    "editTokenHash": "f4cf5fd51f61e70be633a8e40d0f895d4380672434a15892bb5d56fc1d671702",
+    "status": "Active",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "9636a5e3-3f7d-43ff-b84f-9d1b7829e79a",
+    "createdAt": "2026-10-15T18:21:39.195Z",
+    "updatedAt": "2026-10-16T18:21:39.195Z",
+    "fullName": "Sara Hussain",
+    "email": "sara.hussain1@email.com",
+    "whatsapp": "+923133649745",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "university": "UET Lahore",
+    "degree": "BSc Electronics",
+    "department": "Electrical Engineering",
+    "graduationYear": "2026",
+    "primaryDomain": "web-dev",
+    "additionalDomains": [
+      "mechanical-eng",
+      "data-science"
+    ],
+    "subfields": [
+      "frontend-dev",
+      "full-stack"
+    ],
+    "specialization": "",
+    "technicalSkills": [
+      "PostgreSQL",
+      "C++",
+      "TensorFlow",
+      "Python",
+      "JavaScript",
+      "Git"
+    ],
+    "softwareTools": [
+      "Figma",
+      "Android Studio",
+      "IntelliJ IDEA",
+      "Blender",
+      "Slack"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "",
+    "availability": "Project-based",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 15,000/month",
+    "shortIntro": "Hi, I am Sara Hussain. I am passionate about web dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-15T18:21:39.195Z",
+    "editTokenHash": "4eabc35eebdc5bcd19d51a6dabad541dff92a6a0ac865b73aa72bcd00db1edd5",
+    "status": "Under Review",
+    "rating": 4,
+    "tags": [
+      "Detail-Oriented"
+    ],
+    "adminNotes": [
+      {
+        "id": "9686ef8a-4722-4108-9856-4f066f5f6362",
+        "note": "Strong portfolio.",
+        "timestamp": "2026-10-20T18:21:39.195Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "eb0da517-0cac-4ef3-9a58-c66c8adef894",
+    "createdAt": "2026-09-16T18:21:39.195Z",
+    "updatedAt": "2026-09-25T18:21:39.195Z",
+    "fullName": "Muhammad Javed",
+    "email": "muhammad.javed2@email.com",
+    "whatsapp": "+923973645133",
+    "city": "Rawalpindi",
+    "country": "Pakistan",
+    "university": "PIEAS",
+    "degree": "BSc Mechanical Engineering",
+    "department": "Computer Science",
+    "currentSemester": "3",
+    "graduationYear": "2026",
+    "primaryDomain": "mobile-dev",
+    "additionalDomains": [
+      "software-dev"
+    ],
+    "subfields": [
+      "react-native"
+    ],
+    "specialization": "CAD Design",
+    "technicalSkills": [
+      "PLC Programming",
+      "Illustrator",
+      "Adobe XD"
+    ],
+    "softwareTools": [
+      "VS Code",
+      "Trello",
+      "Notion",
+      "Jira"
+    ],
+    "experienceLevel": "Intermediate",
+    "previousProjects": "Worked on 2 projects including a ML model.",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "On-site",
+    "shortIntro": "Hi, I am Muhammad Javed. I am passionate about mobile dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-16T18:21:39.195Z",
+    "editTokenHash": "4fe5f0a10ca9dbf64f2aad4ed4f692574f526d45504c3265efa35408c29cf970",
+    "status": "Active",
+    "rating": 3,
+    "tags": [],
+    "adminNotes": [
+      {
+        "id": "b2cfb88b-f435-419e-836e-82026247b1a0",
+        "note": "Assigned to Project Alpha.",
+        "timestamp": "2026-09-21T18:21:39.196Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "37f065c4-d219-444c-8f67-5f1b54083269",
+    "createdAt": "2026-11-08T18:21:39.196Z",
+    "updatedAt": "2026-11-12T18:21:39.196Z",
+    "fullName": "Fatima Ahmed",
+    "email": "fatima.ahmed3@email.com",
+    "whatsapp": "+923815779935",
+    "city": "Sialkot",
+    "country": "Pakistan",
+    "university": "IBA Karachi",
+    "degree": "BSc Electronics",
+    "department": "Electrical Engineering",
+    "graduationYear": "2025",
+    "primaryDomain": "ai-ml",
+    "additionalDomains": [
+      "mobile-dev"
+    ],
+    "subfields": [
+      "nlp",
+      "computer-vision"
+    ],
+    "specialization": "UI/UX Design",
+    "technicalSkills": [
+      "SolidWorks",
+      "C++",
+      "Revit",
+      "Python",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "softwareTools": [
+      "Xcode",
+      "Notion",
+      "MATLAB Simulink",
+      "Jira"
+    ],
+    "experienceLevel": "Experienced",
+    "portfolioLink": "https://github.com/fatimaahmed",
+    "availability": "Full-time",
+    "workArrangement": "Remote",
+    "shortIntro": "Hi, I am Fatima Ahmed. I am passionate about ai ml and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-11-08T18:21:39.196Z",
+    "editTokenHash": "5d78ce6ae0cb44ec35a464490ce09d3c04d5eb7c95a9bb60dbf3848c2ae1adef",
+    "status": "Under Review",
+    "tags": [
+      "Detail-Oriented"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "51339744-86df-4b03-9fdd-86738cf85bc0",
+    "createdAt": "2026-11-04T18:21:39.196Z",
+    "updatedAt": "2026-11-09T18:21:39.196Z",
+    "fullName": "Ali Iqbal",
+    "email": "ali.iqbal4@email.com",
+    "whatsapp": "+923289198937",
+    "city": "Rawalpindi",
+    "country": "Pakistan",
+    "university": "UCP",
+    "degree": "BS Data Science",
+    "department": "Electrical Engineering",
+    "graduationYear": "2027",
+    "primaryDomain": "data-science",
+    "additionalDomains": [],
+    "subfields": [
+      "data-analysis"
+    ],
+    "specialization": "Data Analytics",
+    "technicalSkills": [
+      "TypeScript",
+      "Next.js",
+      "PyTorch",
+      "Django",
+      "Java"
+    ],
+    "softwareTools": [
+      "MATLAB Simulink",
+      "GitHub"
+    ],
+    "experienceLevel": "Beginner",
+    "previousProjects": "Worked on 4 projects including a IoT system.",
+    "portfolioLink": "https://github.com/aliiqbal",
+    "availability": "Full-time",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 10,000/month",
+    "shortIntro": "Hi, I am Ali Iqbal. I am passionate about data science and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-11-04T18:21:39.196Z",
+    "editTokenHash": "9fc0b0dcd3b68b5fbdd08a89fd57a57099731a569acb3e5db7158c99812d69bc",
+    "status": "Active",
+    "rating": 4,
+    "tags": [
+      "Creative",
+      "Responsive"
+    ],
+    "adminNotes": [
+      {
+        "id": "9a439285-f85a-4cef-af0c-2b1285672251",
+        "note": "Assigned to Project Alpha.",
+        "timestamp": "2026-11-09T18:21:39.196Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "2f603e69-de63-4dc7-95f6-a0840f70e7e5",
+    "createdAt": "2026-09-01T18:21:39.196Z",
+    "updatedAt": "2026-09-07T18:21:39.196Z",
+    "fullName": "Ayesha Aslam",
+    "email": "ayesha.aslam5@email.com",
+    "whatsapp": "+923414162099",
+    "city": "Faisalabad",
+    "country": "Pakistan",
+    "university": "GIK Institute",
+    "degree": "BSc Mechanical Engineering",
+    "department": "Electrical Engineering",
+    "graduationYear": "2025",
+    "primaryDomain": "electrical-eng",
+    "additionalDomains": [
+      "ai-ml",
+      "content-writing"
+    ],
+    "subfields": [
+      "embedded-systems",
+      "iot"
+    ],
+    "specialization": "Embedded Systems",
+    "technicalSkills": [
+      "Power BI",
+      "AutoCAD",
+      "Python"
+    ],
+    "softwareTools": [
+      "Slack",
+      "PyCharm",
+      "Blender",
+      "IntelliJ IDEA"
+    ],
+    "experienceLevel": "Beginner",
+    "previousProjects": "Worked on 4 projects including a dashboard.",
+    "portfolioLink": "",
+    "availability": "Project-based",
+    "workArrangement": "Hybrid",
+    "expectedCharges": "PKR 50,000/month",
+    "shortIntro": "Hi, I am Ayesha Aslam. I am passionate about electrical eng and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-01T18:21:39.196Z",
+    "editTokenHash": "103733a1c30b941c6b19729b469c2e6e518c14565fe7ed0a6c07f333c44ff3a2",
+    "status": "Active",
+    "rating": 4,
+    "tags": [
+      "Detail-Oriented",
+      "Self-Motivated"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "8d138ae8-9c44-4405-a768-470a6d65e668",
+    "createdAt": "2026-10-03T18:21:39.196Z",
+    "updatedAt": "2026-10-08T18:21:39.196Z",
+    "fullName": "Hassan Hassan",
+    "email": "hassan.hassan6@email.com",
+    "whatsapp": "+923331095423",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "university": "UCP",
+    "degree": "BSc Computer Science",
+    "department": "Electrical Engineering",
+    "currentSemester": "1",
+    "graduationYear": "2027",
+    "primaryDomain": "mechanical-eng",
+    "additionalDomains": [],
+    "subfields": [
+      "robotics-mech",
+      "fea-cfd"
+    ],
+    "specialization": "Full-Stack Development",
+    "technicalSkills": [
+      "AWS",
+      "Revit",
+      "Python",
+      "Premiere Pro",
+      "MATLAB",
+      "Power BI"
+    ],
+    "softwareTools": [
+      "Jira",
+      "MATLAB Simulink",
+      "PyCharm",
+      "Figma",
+      "GitHub"
+    ],
+    "experienceLevel": "Experienced",
+    "previousProjects": "Worked on 5 projects including a mobile app.",
+    "portfolioLink": "https://github.com/hassanhassan",
+    "availability": "Part-time",
+    "workArrangement": "Hybrid",
+    "shortIntro": "Hi, I am Hassan Hassan. I am passionate about mechanical eng and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-03T18:21:39.196Z",
+    "editTokenHash": "54451e7cbd50af765dac558add54878878e5ef7ae0aea49e0bcbcc8f52dfce60",
+    "status": "New",
+    "rating": 1,
+    "tags": [
+      "Responsive",
+      "Self-Motivated"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "ec551eda-30c7-4226-9e86-cb7c4b20a15b",
+    "createdAt": "2026-11-01T18:21:39.196Z",
+    "updatedAt": "2026-11-07T18:21:39.196Z",
+    "fullName": "Zainab Butt",
+    "email": "zainab.butt7@email.com",
+    "whatsapp": "+923236093007",
+    "city": "Faisalabad",
+    "country": "Pakistan",
+    "university": "Air University",
+    "degree": "BSc Civil Engineering",
+    "department": "Electrical Engineering",
+    "graduationYear": "2026",
+    "primaryDomain": "civil-eng",
+    "additionalDomains": [
+      "mechanical-eng",
+      "data-science"
+    ],
+    "subfields": [],
+    "specialization": "Embedded Systems",
+    "technicalSkills": [
+      "Raspberry Pi",
+      "Next.js",
+      "Figma",
+      "React"
+    ],
+    "softwareTools": [
+      "Trello",
+      "GitHub"
+    ],
+    "experienceLevel": "Intermediate",
+    "previousProjects": "Worked on 3 projects including a mobile app.",
+    "portfolioLink": "",
+    "availability": "Part-time",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 20,000/month",
+    "shortIntro": "Hi, I am Zainab Butt. I am passionate about civil eng and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-11-01T18:21:39.196Z",
+    "editTokenHash": "ffab10dd525a7bc18ca14e32dcc899ee9719d1af496310ae0edf1a0bb55c09c3",
+    "status": "Active",
+    "rating": 5,
+    "tags": [
+      "Responsive"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "34431940-eb99-4bf5-804d-e1a563dcbe1a",
+    "createdAt": "2026-09-09T18:21:39.196Z",
+    "updatedAt": "2026-09-17T18:21:39.196Z",
+    "fullName": "Bilal Farooq",
+    "email": "bilal.farooq8@email.com",
+    "whatsapp": "+923494740533",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "university": "BZU Multan",
+    "degree": "BSc AI & ML",
+    "department": "Computer Science",
+    "currentSemester": "1",
+    "graduationYear": "2025",
+    "primaryDomain": "electronics",
+    "additionalDomains": [],
+    "subfields": [],
+    "specialization": "CAD Design",
+    "technicalSkills": [
+      "C++",
+      "Python",
+      "Premiere Pro",
+      "Docker",
+      "Illustrator"
+    ],
+    "softwareTools": [
+      "Blender",
+      "Canva"
+    ],
+    "experienceLevel": "Beginner",
+    "portfolioLink": "https://github.com/bilalfarooq",
+    "availability": "Project-based",
+    "workArrangement": "Remote",
+    "shortIntro": "Hi, I am Bilal Farooq. I am passionate about electronics and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-09T18:21:39.196Z",
+    "editTokenHash": "a0a98b1a2da725d6aa4fe5cd71b9059c94b75f9442641626d97225aeac627b22",
+    "status": "Under Review",
+    "rating": 3,
+    "tags": [
+      "Self-Motivated",
+      "Responsive"
+    ],
+    "adminNotes": [
+      {
+        "id": "ba517a23-6f3a-4099-955e-fc540c3cc470",
+        "note": "Good communication skills.",
+        "timestamp": "2026-09-14T18:21:39.196Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "d0adea9b-c52b-465c-9ad5-26ffe0673efe",
+    "createdAt": "2026-09-30T18:21:39.197Z",
+    "updatedAt": "2026-10-02T18:21:39.197Z",
+    "fullName": "Hira Ali",
+    "email": "hira.ali9@email.com",
+    "whatsapp": "+923730238456",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "university": "Punjab University",
+    "degree": "BSc Electrical Engineering",
+    "department": "Computer Science",
+    "currentSemester": "4",
+    "graduationYear": "2027",
+    "primaryDomain": "graphic-design",
+    "additionalDomains": [],
+    "subfields": [
+      "motion-graphics",
+      "logo-branding",
+      "ui-ux"
+    ],
+    "specialization": "Full-Stack Development",
+    "technicalSkills": [
+      "React",
+      "MATLAB",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "softwareTools": [
+      "MATLAB Simulink",
+      "IntelliJ IDEA",
+      "Xcode",
+      "Canva",
+      "Android Studio"
+    ],
+    "experienceLevel": "Experienced",
+    "portfolioLink": "https://github.com/hiraali",
+    "availability": "Project-based",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 25,000/month",
+    "shortIntro": "Hi, I am Hira Ali. I am passionate about graphic design and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-30T18:21:39.197Z",
+    "editTokenHash": "031f38a780dbc9ec768cf274b6a48d2e3cba13d8eedbb1e226a44ae85c887cd4",
+    "status": "Shortlisted",
+    "tags": [
+      "Detail-Oriented",
+      "Responsive"
+    ],
+    "adminNotes": [
+      {
+        "id": "a1466247-d12f-4570-b526-4ab3c47d00cb",
+        "note": "Good communication skills.",
+        "timestamp": "2026-10-05T18:21:39.197Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "ea153799-4bcd-4fee-bf90-83a6bc6e5a3d",
+    "createdAt": "2026-09-16T18:21:39.197Z",
+    "updatedAt": "2026-09-25T18:21:39.197Z",
+    "fullName": "Usman Chaudhry",
+    "email": "usman.chaudhry10@email.com",
+    "whatsapp": "+923988820960",
+    "city": "Rawalpindi",
+    "country": "Pakistan",
+    "university": "UCP",
+    "degree": "BSc Electronics",
+    "department": "Electrical Engineering",
+    "graduationYear": "2025",
+    "primaryDomain": "marketing",
+    "additionalDomains": [
+      "software-dev"
+    ],
+    "subfields": [
+      "content-marketing",
+      "social-media",
+      "seo-sem"
+    ],
+    "specialization": "Digital Marketing",
+    "technicalSkills": [
+      "Next.js",
+      "Adobe XD",
+      "PyTorch",
+      "Premiere Pro",
+      "Node.js",
+      "Flutter"
+    ],
+    "softwareTools": [
+      "Postman",
+      "Jira",
+      "Xcode",
+      "Trello",
+      "VS Code"
+    ],
+    "experienceLevel": "Intermediate",
+    "previousProjects": "Worked on 5 projects including a mobile app.",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "On-site",
+    "shortIntro": "Hi, I am Usman Chaudhry. I am passionate about marketing and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-16T18:21:39.197Z",
+    "editTokenHash": "b52f1d47dd18ffdd07d2a7c01c16a37d0365ccce0bd56a829271223300467904",
+    "status": "On Hold",
+    "rating": 5,
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "a392298a-2c40-4cca-bd47-22ef2736d5e4",
+    "createdAt": "2026-10-07T18:21:39.197Z",
+    "updatedAt": "2026-10-16T18:21:39.197Z",
+    "fullName": "Maryam Tariq",
+    "email": "maryam.tariq11@email.com",
+    "whatsapp": "+923188565083",
+    "city": "Multan",
+    "country": "Pakistan",
+    "university": "GIK Institute",
+    "degree": "BSc Electrical Engineering",
+    "department": "Electrical Engineering",
+    "currentSemester": "3",
+    "graduationYear": "2026",
+    "primaryDomain": "content-writing",
+    "additionalDomains": [
+      "web-dev"
+    ],
+    "subfields": [],
+    "specialization": "",
+    "technicalSkills": [
+      "FastAPI",
+      "TensorFlow",
+      "Illustrator",
+      "Raspberry Pi",
+      "Node.js",
+      "SQL"
+    ],
+    "softwareTools": [
+      "Notion",
+      "PyCharm",
+      "Canva"
+    ],
+    "experienceLevel": "Experienced",
+    "previousProjects": "Worked on 3 projects including a IoT system.",
+    "portfolioLink": "",
+    "availability": "Project-based",
+    "workArrangement": "Hybrid",
+    "expectedCharges": "PKR 25,000/month",
+    "shortIntro": "Hi, I am Maryam Tariq. I am passionate about content writing and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-07T18:21:39.197Z",
+    "editTokenHash": "c7fbf07f7042d58b7e7e70d0cfda36b5116e43ccc2e2b737af0c5f8752ed4147",
+    "status": "Approved",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "d7e3131b-7f11-4150-a808-13b30f17a281",
+    "createdAt": "2026-09-18T18:21:39.197Z",
+    "updatedAt": "2026-09-22T18:21:39.197Z",
+    "fullName": "Omar Malik",
+    "email": "omar.malik12@email.com",
+    "whatsapp": "+923370067867",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "university": "Air University",
+    "degree": "BSc Electronics",
+    "department": "Mechanical Engineering",
+    "graduationYear": "2025",
+    "primaryDomain": "biomedical",
+    "additionalDomains": [
+      "software-dev"
+    ],
+    "subfields": [],
+    "specialization": "Machine Learning",
+    "technicalSkills": [
+      "PyTorch",
+      "C++",
+      "React",
+      "Python",
+      "PLC Programming",
+      "Flutter"
+    ],
+    "softwareTools": [
+      "VS Code",
+      "Postman",
+      "Notion"
+    ],
+    "experienceLevel": "Experienced",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "Hybrid",
+    "expectedCharges": "PKR 10,000/month",
+    "shortIntro": "Hi, I am Omar Malik. I am passionate about biomedical and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-18T18:21:39.197Z",
+    "editTokenHash": "baf5b5f538790d4fb47bf0d05de28977992704a01c59f6fb6a48aaf35722cd99",
+    "status": "Under Review",
+    "rating": 2,
+    "tags": [
+      "Creative",
+      "Self-Motivated"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "83260b77-fd3d-4736-a114-f897c49e7529",
+    "createdAt": "2026-09-14T18:21:39.197Z",
+    "updatedAt": "2026-09-22T18:21:39.197Z",
+    "fullName": "Sana Siddiqui",
+    "email": "sana.siddiqui13@email.com",
+    "whatsapp": "+923395209433",
+    "city": "Peshawar",
+    "country": "Pakistan",
+    "university": "NED University",
+    "degree": "BS Data Science",
+    "department": "Computer Science",
+    "currentSemester": "2",
+    "graduationYear": "2026",
+    "primaryDomain": "architecture",
+    "additionalDomains": [],
+    "subfields": [],
+    "specialization": "Full-Stack Development",
+    "technicalSkills": [
+      "Tableau",
+      "Django",
+      "MongoDB",
+      "C++"
+    ],
+    "softwareTools": [
+      "VS Code",
+      "PyCharm",
+      "Figma"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "",
+    "availability": "Part-time",
+    "workArrangement": "Remote",
+    "shortIntro": "Hi, I am Sana Siddiqui. I am passionate about architecture and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-14T18:21:39.197Z",
+    "editTokenHash": "8bbdfc829e78c9c704f1c15627b5a6d903174b66bc8d6b324d3e16bdc7ec3156",
+    "status": "Shortlisted",
+    "rating": 3,
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "f8ce484a-b4cd-4c5a-856f-4f6a12e2bdd1",
+    "createdAt": "2026-10-31T18:21:39.197Z",
+    "updatedAt": "2026-11-04T18:21:39.197Z",
+    "fullName": "Hamza Nasir",
+    "email": "hamza.nasir14@email.com",
+    "whatsapp": "+923351474952",
+    "city": "Hyderabad",
+    "country": "Pakistan",
+    "university": "UET Lahore",
+    "degree": "BSc Civil Engineering",
+    "department": "Computer Science",
+    "currentSemester": "1",
+    "graduationYear": "2025",
+    "primaryDomain": "finance-business",
+    "additionalDomains": [
+      "architecture",
+      "electrical-eng"
+    ],
+    "subfields": [],
+    "specialization": "",
+    "technicalSkills": [
+      "SQL",
+      "React",
+      "PyTorch"
+    ],
+    "softwareTools": [
+      "Xcode",
+      "VS Code",
+      "Jira"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "https://github.com/hamzanasir",
+    "availability": "Full-time",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 20,000/month",
+    "shortIntro": "Hi, I am Hamza Nasir. I am passionate about finance business and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-31T18:21:39.197Z",
+    "editTokenHash": "b7ab79c7e1dc83f540706e8c81897c1d9a6604cc4816c2917f3092f62071d5dc",
+    "status": "Shortlisted",
+    "rating": 1,
+    "tags": [
+      "Creative",
+      "Self-Motivated"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "49225989-efb2-47a8-bc47-a1ab3c84d04b",
+    "createdAt": "2026-10-06T18:21:39.197Z",
+    "updatedAt": "2026-10-09T18:21:39.197Z",
+    "fullName": "Noor Raza",
+    "email": "noor.raza15@email.com",
+    "whatsapp": "+923114209908",
+    "city": "Sialkot",
+    "country": "Pakistan",
+    "university": "BZU Multan",
+    "degree": "BBA",
+    "department": "Electrical Engineering",
+    "graduationYear": "2027",
+    "primaryDomain": "software-dev",
+    "additionalDomains": [],
+    "subfields": [
+      "desktop-apps",
+      "backend-apis",
+      "cloud-computing"
+    ],
+    "specialization": "Embedded Systems",
+    "technicalSkills": [
+      "PyTorch",
+      "SQL",
+      "Django",
+      "Figma",
+      "AutoCAD",
+      "Next.js"
+    ],
+    "softwareTools": [
+      "Android Studio",
+      "VS Code",
+      "Trello",
+      "Xcode"
+    ],
+    "experienceLevel": "Beginner",
+    "previousProjects": "Worked on 5 projects including a mobile app.",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "Remote",
+    "expectedCharges": "PKR 5,000/month",
+    "shortIntro": "Hi, I am Noor Raza. I am passionate about software dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-06T18:21:39.197Z",
+    "editTokenHash": "b5cf62bad95556cb3be2464441570b3dc1db8e6050fc886354b17fef3f98391e",
+    "status": "Under Review",
+    "tags": [
+      "Responsive",
+      "Quick Learner"
+    ],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "a3ca3acd-3159-441c-b9ea-40157ac0a78a",
+    "createdAt": "2026-09-19T18:21:39.197Z",
+    "updatedAt": "2026-09-20T18:21:39.197Z",
+    "fullName": "Ibrahim Mirza",
+    "email": "ibrahim.mirza16@email.com",
+    "whatsapp": "+923487201088",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "university": "UCP",
+    "degree": "BSc Civil Engineering",
+    "department": "Business",
+    "graduationYear": "2026",
+    "primaryDomain": "web-dev",
+    "additionalDomains": [
+      "civil-eng"
+    ],
+    "subfields": [
+      "frontend-dev",
+      "full-stack"
+    ],
+    "specialization": "Machine Learning",
+    "technicalSkills": [
+      "Python",
+      "PLC Programming",
+      "SQL"
+    ],
+    "softwareTools": [
+      "Xcode",
+      "Blender",
+      "IntelliJ IDEA"
+    ],
+    "experienceLevel": "Intermediate",
+    "previousProjects": "Worked on 3 projects including a ML model.",
+    "portfolioLink": "",
+    "availability": "Project-based",
+    "workArrangement": "Hybrid",
+    "shortIntro": "Hi, I am Ibrahim Mirza. I am passionate about web dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-19T18:21:39.197Z",
+    "editTokenHash": "cb4fbe948f25368dbb471b9b2ca336753a1fed76cf8eef360b37873699c6a99e",
+    "status": "Under Review",
+    "rating": 1,
+    "tags": [
+      "Detail-Oriented",
+      "Responsive"
+    ],
+    "adminNotes": [
+      {
+        "id": "8f2e0dbc-0df0-4dc8-9e9f-38340ff399b2",
+        "note": "Follow up next week.",
+        "timestamp": "2026-09-24T18:21:39.197Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "c648ffc1-46a1-4701-92f4-b01d812ac54b",
+    "createdAt": "2026-11-10T18:21:39.197Z",
+    "updatedAt": "2026-11-15T18:21:39.197Z",
+    "fullName": "Rabia Rashid",
+    "email": "rabia.rashid17@email.com",
+    "whatsapp": "+923837571906",
+    "city": "Sialkot",
+    "country": "Pakistan",
+    "university": "Punjab University",
+    "degree": "BSc Computer Science",
+    "department": "Computer Science",
+    "currentSemester": "5",
+    "graduationYear": "2027",
+    "primaryDomain": "mobile-dev",
+    "additionalDomains": [],
+    "subfields": [
+      "react-native",
+      "flutter"
+    ],
+    "specialization": "UI/UX Design",
+    "technicalSkills": [
+      "Arduino",
+      "Node.js",
+      "AWS"
+    ],
+    "softwareTools": [
+      "Xcode",
+      "PyCharm"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "https://github.com/rabiarashid",
+    "availability": "Part-time",
+    "workArrangement": "Hybrid",
+    "shortIntro": "Hi, I am Rabia Rashid. I am passionate about mobile dev and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-11-10T18:21:39.197Z",
+    "editTokenHash": "96ab2fa930b68bee42406ed82863204a75aa24c7a0eeeb96582e8bc6bcf3165e",
+    "status": "Under Review",
+    "rating": 3,
+    "tags": [
+      "Detail-Oriented",
+      "Creative"
+    ],
+    "adminNotes": [
+      {
+        "id": "789661e6-bef6-4c65-9070-a606db2b8fc3",
+        "note": "Strong portfolio.",
+        "timestamp": "2026-11-15T18:21:39.197Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "c2ae1141-e5b8-4500-8a70-5199f19dfa91",
+    "createdAt": "2026-10-08T18:21:39.197Z",
+    "updatedAt": "2026-10-14T18:21:39.197Z",
+    "fullName": "Saad Shah",
+    "email": "saad.shah18@email.com",
+    "whatsapp": "+923558024700",
+    "city": "Sialkot",
+    "country": "Pakistan",
+    "university": "UET Peshawar",
+    "degree": "BSc Software Engineering",
+    "department": "Business",
+    "graduationYear": "2026",
+    "primaryDomain": "ai-ml",
+    "additionalDomains": [
+      "electronics"
+    ],
+    "subfields": [
+      "deep-learning"
+    ],
+    "specialization": "Machine Learning",
+    "technicalSkills": [
+      "Git",
+      "Figma",
+      "PostgreSQL",
+      "SQL",
+      "Power BI"
+    ],
+    "softwareTools": [
+      "Trello",
+      "Blender"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "https://github.com/saadshah",
+    "availability": "Part-time",
+    "workArrangement": "On-site",
+    "shortIntro": "Hi, I am Saad Shah. I am passionate about ai ml and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-10-08T18:21:39.197Z",
+    "editTokenHash": "8ad6ab9709085d7586d6b86413cde7482146f02240b702c0d22d46e20659a89a",
+    "status": "Under Review",
+    "rating": 3,
+    "tags": [
+      "Team Player"
+    ],
+    "adminNotes": [
+      {
+        "id": "9250c23c-714f-4e45-a104-ba012119176a",
+        "note": "Good communication skills.",
+        "timestamp": "2026-10-13T18:21:39.197Z"
+      }
+    ],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  },
+  {
+    "id": "69a4bae0-64ec-419c-b345-bceb4437ebfa",
+    "createdAt": "2026-09-29T18:21:39.197Z",
+    "updatedAt": "2026-10-02T18:21:39.197Z",
+    "fullName": "Amna Qureshi",
+    "email": "amna.qureshi19@email.com",
+    "whatsapp": "+923186045252",
+    "city": "Hyderabad",
+    "country": "Pakistan",
+    "university": "IBA Karachi",
+    "degree": "BSc Computer Science",
+    "department": "Business",
+    "currentSemester": "5",
+    "graduationYear": "2025",
+    "primaryDomain": "data-science",
+    "additionalDomains": [],
+    "subfields": [
+      "big-data",
+      "data-visualization"
+    ],
+    "specialization": "Digital Marketing",
+    "technicalSkills": [
+      "PLC Programming",
+      "AWS",
+      "React"
+    ],
+    "softwareTools": [
+      "Figma",
+      "VS Code",
+      "GitHub"
+    ],
+    "experienceLevel": "Beginner",
+    "portfolioLink": "https://github.com/amnaqureshi",
+    "availability": "Full-time",
+    "workArrangement": "On-site",
+    "expectedCharges": "PKR 25,000/month",
+    "shortIntro": "Hi, I am Amna Qureshi. I am passionate about data science and looking to collaborate on exciting projects.",
+    "consentGiven": true,
+    "consentTimestamp": "2026-09-29T18:21:39.197Z",
+    "editTokenHash": "d0455addd89f0a01239dd9740842dbf209cd24ba85e1a2376daa3b851d161b92",
+    "status": "Active",
+    "rating": 2,
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  }
+]
