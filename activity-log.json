@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4b7040b6-f8db-44eb-b462-fa0e27da1163",
+    "createdAt": "2026-12-02T04:25:51.988Z",
+    "updatedAt": "2026-12-02T04:25:51.988Z",
+    "timestamp": "2026-12-02T04:25:51.988Z",
+    "type": "admin_login",
+    "targetType": "system",
+    "description": "Admin login from 111.68.96.123"
+  }
+]
