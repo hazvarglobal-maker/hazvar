@@ -1,0 +1,39 @@
+[
+  {
+    "id": "e1bf1f7b-9aeb-4b87-9fd0-da9ec147944d",
+    "createdAt": "2026-12-02T04:33:29.349Z",
+    "updatedAt": "2026-12-02T04:33:29.349Z",
+    "fullName": "Haseeb",
+    "email": "haseebzafar886@gmail.com",
+    "whatsapp": "55566555",
+    "city": "Sargodha",
+    "country": "Pakistan",
+    "university": "Air",
+    "degree": "Bs ee",
+    "department": "Ee",
+    "currentSemester": "5th",
+    "graduationYear": "2026",
+    "primaryDomain": "electrical-eng",
+    "additionalDomains": [],
+    "subfields": [
+      "pcb-design"
+    ],
+    "specialization": "Hh",
+    "technicalSkills": [],
+    "softwareTools": [],
+    "experienceLevel": "Intermediate",
+    "previousProjects": "Bb",
+    "portfolioLink": "",
+    "availability": "Project-based",
+    "workArrangement": "Remote",
+    "consentGiven": true,
+    "consentTimestamp": "2026-12-02T04:33:29.349Z",
+    "editTokenHash": "ec4661279c907af4c0872c1516d1366706d9945273a09bca919803fb537f6197",
+    "status": "New",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
+  }
+]
