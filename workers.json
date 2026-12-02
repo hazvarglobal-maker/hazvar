@@ -92,5 +92,63 @@
     "assignedProjects": [],
     "communicationLog": [],
     "changeHistory": []
+  },
+  {
+    "id": "2e70f072-53cb-4598-809e-aa0bfe6ab079",
+    "createdAt": "2026-12-02T21:51:16.753Z",
+    "updatedAt": "2026-12-02T21:51:16.753Z",
+    "fullName": "Muhammad Bilal",
+    "email": "muhammadbilal765060@gmail.com",
+    "whatsapp": "+923106443878",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "university": "Air University Islamabad",
+    "degree": "BS Computer Science",
+    "department": "Department of Computer Science",
+    "currentSemester": "7",
+    "graduationYear": "2027",
+    "primaryDomain": "mobile-dev",
+    "additionalDomains": [
+      "software-dev",
+      "web-dev",
+      "ai-ml"
+    ],
+    "subfields": [
+      "ios-dev",
+      "react-native",
+      "flutter",
+      "mobile-ui-ux",
+      "mobile-backend",
+      "desktop-apps",
+      "backend-apis",
+      "system-programming",
+      "database-design",
+      "full-stack",
+      "ecommerce",
+      "cms"
+    ],
+    "specialization": "Full Stack",
+    "technicalSkills": [
+      "React",
+      "Node",
+      "Dart"
+    ],
+    "softwareTools": [
+      "Vs Code"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "",
+    "availability": "Part-time",
+    "workArrangement": "Hybrid",
+    "expectedCharges": "10/hour",
+    "consentGiven": true,
+    "consentTimestamp": "2026-12-02T21:51:16.753Z",
+    "editTokenHash": "c6dffadc09aaadddbb0053ad35ec78effc1b99c3b8d40046463adef57f1bc076",
+    "status": "New",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
   }
 ]
