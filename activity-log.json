@@ -60,5 +60,19 @@
     "type": "admin_login",
     "targetType": "system",
     "description": "Admin login from 182.182.184.121"
+  },
+  {
+    "id": "55e07efc-f83d-442d-a575-9744ac7810d5",
+    "createdAt": "2026-12-02T21:51:18.001Z",
+    "updatedAt": "2026-12-02T21:51:18.001Z",
+    "timestamp": "2026-12-02T21:51:18.001Z",
+    "type": "worker_registered",
+    "targetId": "2e70f072-53cb-4598-809e-aa0bfe6ab079",
+    "targetType": "worker",
+    "description": "New worker registered: Muhammad Bilal",
+    "metadata": {
+      "email": "muhammadbilal765060@gmail.com",
+      "primaryDomain": "mobile-dev"
+    }
   }
 ]
