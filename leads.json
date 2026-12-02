@@ -2,7 +2,7 @@
   {
     "id": "07f93556-b50b-412e-a20e-01f91cc07707",
     "createdAt": "2026-12-02T04:48:08.385Z",
-    "updatedAt": "2026-12-02T04:53:17.579Z",
+    "updatedAt": "2026-12-02T04:53:20.852Z",
     "referenceId": "HVL-MX5NAP4X-BCSU",
     "name": "..",
     "organization": ".",
@@ -22,8 +22,6 @@
     "status": "New",
     "adminNotes": [],
     "statusHistory": [],
-    "assignedWorkers": [
-      "e1bf1f7b-9aeb-4b87-9fd0-da9ec147944d"
-    ]
+    "assignedWorkers": []
   }
 ]
