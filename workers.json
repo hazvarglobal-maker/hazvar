@@ -35,5 +35,62 @@
     "assignedProjects": [],
     "communicationLog": [],
     "changeHistory": []
+  },
+  {
+    "id": "e35eaf29-30e8-4e05-9679-eacd1dd47392",
+    "createdAt": "2026-12-02T12:41:11.562Z",
+    "updatedAt": "2026-12-02T12:41:11.562Z",
+    "fullName": "Abdur-Rahman",
+    "email": "aryofficial03@gmail.com",
+    "whatsapp": "03704443903",
+    "city": "Sargodha",
+    "country": "Pakistan",
+    "university": "RIPHAH International",
+    "degree": "Bs computer science",
+    "department": "Computer science",
+    "currentSemester": "6th",
+    "graduationYear": "2028",
+    "primaryDomain": "web-dev",
+    "additionalDomains": [
+      "software-dev",
+      "mobile-dev",
+      "marketing"
+    ],
+    "subfields": [
+      "frontend-dev",
+      "full-stack",
+      "ecommerce",
+      "pwa",
+      "desktop-apps",
+      "backend-apis",
+      "database-design",
+      "social-media"
+    ],
+    "specialization": "Software development of any kind",
+    "technicalSkills": [
+      "React",
+      "Vue",
+      "Laravel",
+      "Php",
+      "SQL"
+    ],
+    "softwareTools": [
+      "Vs code"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "Hybrid",
+    "shortIntro": "I love creating backends of websites software",
+    "consentGiven": true,
+    "cvPath": "data/uploads/e35eaf29-30e8-4e05-9679-eacd1dd47392/cv.pdf",
+    "consentTimestamp": "2026-12-02T12:41:11.562Z",
+    "editTokenHash": "2109ee5a8efb403497d62ec6195ab4624bde543bc812ad22d36e79853691d47f",
+    "status": "New",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
   }
 ]
