@@ -51,5 +51,14 @@
       "email": "aryofficial03@gmail.com",
       "primaryDomain": "web-dev"
     }
+  },
+  {
+    "id": "c8f069d4-00aa-4e20-aff2-cf4f14c0e4c2",
+    "createdAt": "2026-12-02T14:36:35.893Z",
+    "updatedAt": "2026-12-02T14:36:35.893Z",
+    "timestamp": "2026-12-02T14:36:35.893Z",
+    "type": "admin_login",
+    "targetType": "system",
+    "description": "Admin login from 182.182.184.121"
   }
 ]
