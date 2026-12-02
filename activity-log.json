@@ -21,5 +21,21 @@
       "email": "haseebzafar886@gmail.com",
       "primaryDomain": "electrical-eng"
     }
+  },
+  {
+    "id": "700fda30-789c-4355-a633-0b28d00032fa",
+    "createdAt": "2026-12-02T04:48:09.675Z",
+    "updatedAt": "2026-12-02T04:48:09.675Z",
+    "timestamp": "2026-12-02T04:48:09.675Z",
+    "type": "lead_submitted",
+    "targetId": "07f93556-b50b-412e-a20e-01f91cc07707",
+    "targetType": "lead",
+    "description": "New project submitted: Hh v v by ..",
+    "metadata": {
+      "referenceId": "HVL-MX5NAP4X-BCSU",
+      "domains": [
+        "video-production"
+      ]
+    }
   }
 ]
