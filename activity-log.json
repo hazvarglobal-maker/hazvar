@@ -37,5 +37,19 @@
         "video-production"
       ]
     }
+  },
+  {
+    "id": "97a8739d-8344-47fe-8286-6b8481fe9b6d",
+    "createdAt": "2026-12-02T12:41:12.954Z",
+    "updatedAt": "2026-12-02T12:41:12.954Z",
+    "timestamp": "2026-12-02T12:41:12.954Z",
+    "type": "worker_registered",
+    "targetId": "e35eaf29-30e8-4e05-9679-eacd1dd47392",
+    "targetType": "worker",
+    "description": "New worker registered: Abdur-Rahman",
+    "metadata": {
+      "email": "aryofficial03@gmail.com",
+      "primaryDomain": "web-dev"
+    }
   }
 ]
