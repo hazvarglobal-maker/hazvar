@@ -101,5 +101,19 @@
     "type": "admin_login",
     "targetType": "system",
     "description": "Admin login from 182.182.184.121"
+  },
+  {
+    "id": "6deefaae-0453-4b08-97ba-f12e77cdfbac",
+    "createdAt": "2026-12-04T15:51:13.739Z",
+    "updatedAt": "2026-12-04T15:51:13.739Z",
+    "timestamp": "2026-12-04T15:51:13.739Z",
+    "type": "worker_registered",
+    "targetId": "d0a042e7-bb0f-4e05-b127-6f1205cb996b",
+    "targetType": "worker",
+    "description": "New worker registered: Hamza Javaid",
+    "metadata": {
+      "email": "hamzajavaid026@gmail.com",
+      "primaryDomain": "mobile-dev"
+    }
   }
 ]
