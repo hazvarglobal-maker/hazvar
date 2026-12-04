@@ -183,5 +183,65 @@
     "assignedProjects": [],
     "communicationLog": [],
     "changeHistory": []
+  },
+  {
+    "id": "404a777a-474e-41a7-ab9c-5df62d6dadc6",
+    "createdAt": "2026-12-04T19:12:35.908Z",
+    "updatedAt": "2026-12-04T19:12:35.908Z",
+    "fullName": "Humayun Sayed",
+    "email": "humayunsaeed19879@gmail.com",
+    "whatsapp": "03410411299",
+    "city": "islamabad",
+    "country": "Pakistan",
+    "university": "Air university e9 Islamabad",
+    "degree": "Bs software engineering",
+    "department": "Creative technologies",
+    "currentSemester": "3rd",
+    "graduationYear": "2029",
+    "primaryDomain": "web-dev",
+    "additionalDomains": [
+      "software-dev",
+      "ai-ml",
+      "graphic-design"
+    ],
+    "subfields": [
+      "frontend-dev",
+      "full-stack",
+      "ecommerce",
+      "pwa",
+      "backend-apis",
+      "ui-ux"
+    ],
+    "specialization": "Mern stack,django",
+    "technicalSkills": [
+      "Reactjs",
+      "Django",
+      "Mongodb",
+      "Expressjs",
+      "Nodejs",
+      "Html",
+      "Css",
+      "Tailwind css"
+    ],
+    "softwareTools": [
+      "Vs code",
+      "Figma"
+    ],
+    "experienceLevel": "Experienced",
+    "previousProjects": "I have worked on multiple projects such as e-commerce,I notebook,patient health tracking,M-Tag,business management systems",
+    "portfolioLink": "https://www.linkedin.com/in/humayun-sayed-0671122a0?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "availability": "Part-time",
+    "workArrangement": "Hybrid",
+    "shortIntro": "I am a mern stack developer and I have also worked on Django, back in 2024 I did job at ayrasol services as a frontend web developer and I m in this field since 2022.",
+    "consentGiven": true,
+    "cvPath": "data/uploads/404a777a-474e-41a7-ab9c-5df62d6dadc6/cv.pdf",
+    "consentTimestamp": "2026-12-04T19:12:35.908Z",
+    "editTokenHash": "925516f7a2498a405b13a928a47b39aa646410e52516e25953effd71064938b1",
+    "status": "New",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
   }
 ]
