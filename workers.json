@@ -187,7 +187,7 @@
   {
     "id": "404a777a-474e-41a7-ab9c-5df62d6dadc6",
     "createdAt": "2026-12-04T19:12:35.908Z",
-    "updatedAt": "2026-12-04T19:12:35.908Z",
+    "updatedAt": "2026-12-04T19:13:35.549Z",
     "fullName": "Humayun Sayed",
     "email": "humayunsaeed19879@gmail.com",
     "whatsapp": "03410411299",
@@ -242,6 +242,7 @@
     "adminNotes": [],
     "assignedProjects": [],
     "communicationLog": [],
-    "changeHistory": []
+    "changeHistory": [],
+    "expectedCharges": ""
   }
 ]
