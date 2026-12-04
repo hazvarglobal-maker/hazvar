@@ -124,5 +124,19 @@
     "type": "admin_login",
     "targetType": "system",
     "description": "Admin login from 182.182.184.121"
+  },
+  {
+    "id": "c140e34f-9c2a-4a8a-9551-cd7060897170",
+    "createdAt": "2026-12-04T19:12:37.065Z",
+    "updatedAt": "2026-12-04T19:12:37.065Z",
+    "timestamp": "2026-12-04T19:12:37.065Z",
+    "type": "worker_registered",
+    "targetId": "404a777a-474e-41a7-ab9c-5df62d6dadc6",
+    "targetType": "worker",
+    "description": "New worker registered: Humayun Sayed",
+    "metadata": {
+      "email": "humayunsaeed19879@gmail.com",
+      "primaryDomain": "web-dev"
+    }
   }
 ]
