@@ -174,5 +174,19 @@
     "type": "admin_login",
     "targetType": "system",
     "description": "Admin login from 182.182.184.121"
+  },
+  {
+    "id": "542845bd-86a9-4456-b32b-4d8fe282aa5e",
+    "createdAt": "2026-12-09T10:56:24.130Z",
+    "updatedAt": "2026-12-09T10:56:24.130Z",
+    "timestamp": "2026-12-09T10:56:24.130Z",
+    "type": "worker_registered",
+    "targetId": "160cbf99-495c-4b58-822e-328b3873637a",
+    "targetType": "worker",
+    "description": "New worker registered: Qaiser khan",
+    "metadata": {
+      "email": "qaiserkhan639@gmail.com",
+      "primaryDomain": "electrical-eng"
+    }
   }
 ]
