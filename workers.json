@@ -248,7 +248,7 @@
   {
     "id": "160cbf99-495c-4b58-822e-328b3873637a",
     "createdAt": "2026-12-09T10:56:22.783Z",
-    "updatedAt": "2026-12-09T10:56:22.783Z",
+    "updatedAt": "2026-12-09T10:58:53.737Z",
     "fullName": "Qaiser khan",
     "email": "qaiserkhan639@gmail.com",
     "whatsapp": "+923438223614",
@@ -296,6 +296,8 @@
     "adminNotes": [],
     "assignedProjects": [],
     "communicationLog": [],
-    "changeHistory": []
+    "changeHistory": [],
+    "previousProjects": "",
+    "expectedCharges": ""
   }
 ]
