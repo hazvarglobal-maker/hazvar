@@ -244,5 +244,58 @@
     "communicationLog": [],
     "changeHistory": [],
     "expectedCharges": ""
+  },
+  {
+    "id": "160cbf99-495c-4b58-822e-328b3873637a",
+    "createdAt": "2026-12-09T10:56:22.783Z",
+    "updatedAt": "2026-12-09T10:56:22.783Z",
+    "fullName": "Qaiser khan",
+    "email": "qaiserkhan639@gmail.com",
+    "whatsapp": "+923438223614",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "university": "Bahauddin Zakariya University Multan",
+    "degree": "B.Sc. Electrical Engineering",
+    "department": "Department of Electrical Engineering",
+    "currentSemester": "Graduated",
+    "graduationYear": "2024",
+    "primaryDomain": "electrical-eng",
+    "additionalDomains": [
+      "electronics"
+    ],
+    "subfields": [
+      "power-systems",
+      "control-systems",
+      "iot",
+      "renewable-energy"
+    ],
+    "specialization": "Power Generation, Distribution and Protection",
+    "technicalSkills": [
+      "MATLAB",
+      "C",
+      "C++",
+      "Proteus",
+      "ETAP"
+    ],
+    "softwareTools": [
+      "ETAP",
+      "Proteus"
+    ],
+    "experienceLevel": "Intermediate",
+    "portfolioLink": "",
+    "availability": "Full-time",
+    "workArrangement": "On-site",
+    "shortIntro": "I am an Electrical Engineering graduate passionate about technology, renewable energy, and innovation. I enjoy learning, solving problems, and exploring new opportunities. As a collaborator, I value teamwork, open communication, and taking responsibility. I am driven by continuous growth, shared success, and making a meaningful impact.",
+    "consentGiven": true,
+    "cvPath": "data/uploads/160cbf99-495c-4b58-822e-328b3873637a/cv.pdf",
+    "portfolioFilePath": "data/uploads/160cbf99-495c-4b58-822e-328b3873637a/portfolio.pdf",
+    "consentTimestamp": "2026-12-09T10:56:22.783Z",
+    "editTokenHash": "c691bfc3726ab1e287f91c2fab6b4102d5047377357c5d73c97efe1b03899806",
+    "status": "New",
+    "tags": [],
+    "adminNotes": [],
+    "assignedProjects": [],
+    "communicationLog": [],
+    "changeHistory": []
   }
 ]
