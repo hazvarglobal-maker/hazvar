@@ -188,5 +188,14 @@
       "email": "qaiserkhan639@gmail.com",
       "primaryDomain": "electrical-eng"
     }
+  },
+  {
+    "id": "ddf37aac-a6bc-4e7a-bb18-12ff0996df10",
+    "createdAt": "2026-12-12T09:28:09.328Z",
+    "updatedAt": "2026-12-12T09:28:09.328Z",
+    "timestamp": "2026-12-12T09:28:09.328Z",
+    "type": "admin_login",
+    "targetType": "system",
+    "description": "Admin login from 39.62.147.129"
   }
 ]
